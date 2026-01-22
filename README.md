@@ -138,5 +138,11 @@ You can adjust these parameters based on your desired behavior for the system (e
 
 ---
 
+## License
+
+This project is licensed under the **MIT License**.  
+
+---
+
 **Thank you for checking out this project!** 
 You are welcome to **fork**, **improve**, or **use** it for learning purposes.
