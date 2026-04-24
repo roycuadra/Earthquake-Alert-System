@@ -52,6 +52,8 @@ The author is not responsible for any damage, injury, or loss caused by using th
 
 ## Solar Powered Setup:
 
+I also created this solar powered setup so the system no longer relies on main power, allowing it to operate independently and remain active even during power outages for continuous earthquake monitoring.
+
 ![Circuit Diagram](./img/solar.png)
 
 ### HW-085 Voltage Setting Guide
