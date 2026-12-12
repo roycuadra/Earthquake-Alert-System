@@ -1,3 +1,7 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128371.svg)](https://doi.org/10.5281/zenodo.25128371)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--0825--686X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0825-686X)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 # DIY Earthquake Alert System
 
 A DIY **Earthquake Alert System** built with the ESP8266 NodeMCU ESP12E and an MPU6050 6-axis accelerometer + gyroscope module.  
