@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+
+message: "If you use this software in your research, please cite it using the following metadata."
+
+title: "Earthquake Alert System"
+
+type: software
+
+authors:
+  - given-names: "Roy"
+    family-names: "Cuadra"
+    orcid: "https://orcid.org/0009-0007-0825-686X"
+
+doi: "10.5281/zenodo.25128371"
+
+version: "1.0.0"
+
+date-released: "2026-12-12"
+
+abstract: >
+  An open-source, low-cost earthquake alert and vibration
+  monitoring prototype developed using the ESP8266 NodeMCU
+  ESP12E microcontroller and MPU6050 inertial measurement unit.
+
+  The firmware incorporates automatic baseline calibration,
+  acceleration-based vibration measurement, moving-average
+  filtering, noise suppression, configurable detection
+  thresholds, and sustained-vibration detection.
+
+  The system provides audible and visual alarms, sensor
+  reconnection attempts, automatic periodic system restart,
+  and an optional solar-powered hardware configuration.
+
+  Intended for educational applications, embedded systems
+  experimentation, vibration monitoring, signal processing,
+  and disaster risk reduction research.
+
+  This system is an experimental prototype and is not
+  intended to replace certified seismic monitoring or
+  earthquake early warning systems.
+
+repository-code: "https://github.com/roycuadra/Earthquake-Alert-System"
+
+repository-artifact: "https://doi.org/10.5281/zenodo.25128371"
+
+license: MIT
+
+keywords:
+  - Earthquake Detection
+  - Earthquake Alert System
+  - Seismic Monitoring
+  - Vibration Monitoring
+  - Disaster Risk Reduction
+  - Disaster Management
+  - ESP8266
+  - NodeMCU
+  - MPU6050
+  - Accelerometer
+  - Inertial Measurement Unit
+  - Signal Processing
+  - Moving Average Filter
+  - Embedded Systems
+  - Solar Energy
+  - Renewable Energy
+  - Open-Source Software
+  - Low-Cost Sensors
+  - Philippines
